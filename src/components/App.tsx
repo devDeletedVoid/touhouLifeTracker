@@ -5,7 +5,7 @@ const STORAGE_KEY = "touhou-scores";
 
 
 function App() {
-  const availableGames = ["Touhou 6: ESD", "Touhou 7: PCB"];
+  const availableGames = ["Touhou 6: ESD", "Touhou 7: PCB", "Touhou 8: UN", "Touhou 9: PoFV", "Touhou 10: MoF", "Touhou 11: SA"];
   const [gameSelected, setGameSelected] = useState(availableGames[0]);
   const fields = ["Stage 1", "Stage 2", "Stage 3", "Stage 4", "Stage 5", "Stage 6", "Extra"];
 
