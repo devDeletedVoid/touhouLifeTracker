@@ -1,0 +1,11 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.gameTab {
+    flex: auto;
+}
+
+.border {
+    border: 2px solid red;
+}
