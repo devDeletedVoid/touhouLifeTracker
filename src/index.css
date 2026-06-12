@@ -1,11 +1,108 @@
 :root {
     font-family: Arial, Helvetica, sans-serif;
+
+    --primary_color: #ffffff;
+
+    --border_color: rgb(12, 12, 12) color: rgb(15, 15, 15);
 }
 
-.gameTab {
-    flex: auto;
+body {
+    background-color: rgb(245, 245, 245);
+    margin: 0;
 }
 
 .border {
-    border: 2px solid red;
+    border: 1.5px solid rgb(12, 12, 12);
+}
+
+.main {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    height: 85vh;
+    border-radius: 8px;
+}
+
+.sidebar {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 200px;
+    max-height: 350px;
+    border-radius: 8px;
+
+    background-color: var(--primary_color);
+}
+
+.sub-title {
+    font-size: 18px;
+}
+
+.input-container {
+    margin: 15px;
+    padding: 15px;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
+
+    vertical-align: middle;
+}
+
+.header {
+    padding: 15px;
+    border-bottom: 1.5px solid rgb(12, 12, 12);
+
+    flex-direction: row;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+    height: 15px;
+    gap: 5px;
+
+    background-color: var(--primary_color);
+}
+
+.title {
+    font-weight: bold;
+    font-size: 24px;
+    padding: 5px 5px 5px 0px;
+}
+
+.stage-title {
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px;
+}
+
+.game-container {
+    overflow-y: auto;
+    border-radius: 8px;
+    padding: 8px;
+    width: 100%;
+
+    background-color: var(--primary_color);
+}
+
+.clear-data-button {
+    margin: 5px;
+}
+
+.margin {
+    margin: 2px
+}
+
+@media (max-width: 400px) {
+    .main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
 }
